@@ -3,69 +3,125 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Aliyan Ahmed’s software engineering and UI/UX portfolio, featuring conversational AI, web applications, and interface design.">
-  <title>Aliyan Ahmed — Software Engineer &amp; UI/UX Designer</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Aliyan Ahmed’s interactive project desk. Explore voice AI, a bilingual legal chatbot, and a calculator.">
+  <title>Aliyan Ahmed / Project desk</title>
+  <link rel="stylesheet" href="style.css?v=desk2">
 </head>
-<body id="top">
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="shell mast">
-    <a class="brand" href="#top" aria-label="Aliyan.dev home"><b aria-hidden="true">a.</b>Aliyan.dev</a>
-    <nav aria-label="Main navigation"><a href="#projects">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-  </header>
-  <main id="main" class="shell">
-    <section class="hero" aria-labelledby="name">
-      <div><p class="eyebrow">Software engineer &amp; UI/UX designer</p>
-        <h1 id="name">Aliyan<br><em>Ahmed.</em></h1>
-        <p class="intro">I design interfaces and build tools that turn everyday questions into conversations.</p>
-        <a class="button" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
-      </div>
-      <a class="feature" href="https://github.com/Aliyan4848/voice-ai-app">
-        <span class="eyebrow">Featured project</span>
-        <span class="wave" aria-hidden="true">
-          <i style="--height:12%"></i>
-          <i style="--height:18%"></i>
-          <i style="--height:13%"></i>
-          <i style="--height:31%"></i>
-          <i style="--height:22%"></i>
-          <i style="--height:48%"></i>
-          <i style="--height:67%"></i>
-          <i style="--height:40%"></i>
-          <i style="--height:27%"></i>
-          <i style="--height:53%"></i>
-          <i style="--height:76%"></i>
-          <i style="--height:99%"></i>
-          <i style="--height:86%"></i>
-          <i style="--height:63%"></i>
-          <i style="--height:39%"></i>
-          <i style="--height:59%"></i>
-          <i style="--height:81%"></i>
-          <i style="--height:69%"></i>
-          <i style="--height:46%"></i>
-          <i style="--height:26%"></i>
-          <i style="--height:41%"></i>
-          <i style="--height:54%"></i>
-          <i style="--height:33%"></i>
-          <i style="--height:18%"></i>
-          <i style="--height:25%"></i>
-          <i style="--height:12%"></i>
-          <i style="--height:8%"></i>
-        </span>
-        <span class="feature-title">Voice AI Assistant <span aria-hidden="true">↗</span></span>
-        <span class="caption">Voice-to-voice AI · Gradio</span>
-      </a>
-    </section>
-    <section id="projects" aria-labelledby="work-title">
-      <h2 id="work-title">Selected work</h2>
-      <a class="project" href="https://github.com/Aliyan4848/voice-ai-app"><span class="category">Conversational AI</span><div><h3>Voice AI Assistant</h3><p>A voice interface that listens with Whisper, remembers the conversation, and speaks its reply aloud.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-      <a class="project" href="https://github.com/Aliyan4848/Legal-Aid-Chatbot"><span class="category">Web application</span><div><h3>Pakistani Legal Aid Chatbot</h3><p>An Urdu and English interface for exploring questions about Pakistani law, built with Next.js and Flask.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-      <a class="project" href="https://github.com/Aliyan4848/Calculator"><span class="category">Everyday tools</span><div><h3>Calculator</h3><p>A compact Streamlit app for everyday calculations.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
-    </section>
-    <section id="about" class="about"><div><h2>About me</h2><p>I’m a software engineer with a designer’s interest in how people use what I build. My work spans web and mobile apps, interface design, and branding.</p></div>
-      <div id="skills"><h3>Skills</h3><ul><li>Web development</li><li>App development</li><li>UI/UX design</li><li>Brand design</li><li>AI integration</li></ul></div>
-    </section>
-    <section id="contact" class="contact"><div><p class="eyebrow">Contact</p><h2>Find me on GitHub.</h2></div><a class="button" href="https://github.com/Aliyan4848">@Aliyan4848 <span aria-hidden="true">↗</span></a></section>
-  </main>
-  <footer class="shell"><span>© 2026 Aliyan Ahmed</span><a href="#top">Back to top ↑</a></footer>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+<header><div><h1>Aliyan Ahmed<span>.</span></h1><p>Software engineer &amp; interface designer</p></div><a href="https://github.com/Aliyan4848">GitHub ↗</a></header>
+<main id="work">
+  <div class="case">
+    <aside><h2>Project desk</h2><nav aria-label="Project selector">
+      <a href="#voice"><small>01</small>Voice AI Assistant</a>
+      <a href="#legal"><small>02</small>Legal Aid Chatbot</a>
+      <a href="#calc"><small>03</small>Calculator</a>
+    </nav><div class="vents" aria-hidden="true"></div></aside>
+    <div class="bay">
+      <section id="voice"><div class="plate"><span>01 / Audio</span><span>Gradio · Whisper</span></div>
+        <h2>Voice AI Assistant</h2><p>A conversation that starts and ends in speech. Whisper transcribes the question, LLaMA drafts a reply, and gTTS gives it a voice.</p>
+        <div class="scope"><div class="readout"><span>Tone generator</span><output id="frequency" for="pitch">220 Hz</output></div>
+          <canvas width="900" height="210" aria-label="Sine wave at the selected pitch">Sine wave preview</canvas>
+          <div class="ruler" aria-hidden="true"><span>0 ms</span><span>10 ms</span><span>20 ms</span></div>
+        </div>
+        <div class="controls"><button id="listen">Play tone</button><label for="pitch">Pitch</label><input id="pitch" type="range" min="110" max="550" step="1" value="220"></div>
+        <a class="source" href="https://github.com/Aliyan4848/voice-ai-app">Explore voice assistant source ↗</a>
+      </section>
+      <section id="legal"><div class="plate"><span>02 / Language</span><span>Next.js · Flask</span></div><h2>Legal Aid Chatbot</h2><p>A bilingual interface for questions about Pakistani law. Switch the sample prompt between English and Urdu.</p>
+        <div class="paper"><div class="readout">Sample prompt</div><blockquote id="prompt" lang="en">What topics can I ask about?</blockquote><div class="switch"><button data-lang="en" aria-pressed="true">English</button><button data-lang="ur" aria-pressed="false" lang="ur">اردو</button></div></div>
+        <a class="source" href="https://github.com/Aliyan4848/Legal-Aid-Chatbot">Explore chatbot source ↗</a>
+      </section>
+      <section id="calc"><div class="plate"><span>03 / Numbers</span><span>Streamlit</span></div><h2>Calculator</h2><p>A compact tool for everyday arithmetic. Try a calculation here.</p>
+        <form id="sum"><div class="paper numbers"><label>First number<input name="first" type="number" step="any" value="48" required></label><label>Operation<select name="op"><option value="+">+</option><option value="-">−</option><option value="*">×</option><option value="/">÷</option></select></label><label>Second number<input name="second" type="number" step="any" value="12" required></label><output id="answer" aria-live="polite">60</output></div><button>Calculate</button></form>
+        <a class="source" href="https://github.com/Aliyan4848/Calculator">Explore calculator source ↗</a>
+      </section>
+      <noscript>The interactive previews require JavaScript. Each project’s source is linked above.</noscript>
+    </div>
+  </div>
+  <details><summary>About Aliyan <span aria-hidden="true">+</span></summary><p>I build web and mobile apps and design the interfaces people use to navigate them. My practice spans UI/UX, branding, and AI integration.</p><a href="https://github.com/Aliyan4848">Find me on GitHub ↗</a></details>
+</main>
+<footer>Aliyan Ahmed / Portfolio</footer>
+<script>
+const panels = [...document.querySelectorAll('.bay section')];
+const links = [...document.querySelectorAll('nav a')];
+const pitch = document.querySelector('#pitch');
+const canvas = document.querySelector('canvas');
+const listen = document.querySelector('#listen');
+let audio, oscillator;
+
+function draw() {
+  document.querySelector('#frequency').textContent = pitch.value + ' Hz';
+  if (oscillator) oscillator.frequency.setTargetAtTime(Number(pitch.value), audio.currentTime, 0.015);
+  const pen = canvas.getContext('2d');
+  if (!pen) return;
+  pen.clearRect(0, 0, canvas.width, canvas.height);
+  pen.strokeStyle = '#c1ff89';
+  pen.lineWidth = 4;
+  pen.beginPath();
+  for (let x = 0; x <= canvas.width; x++) {
+    const y = 105 - 71 * Math.sin(x / canvas.width * .02 * Number(pitch.value) * 2 * Math.PI);
+    if (x === 0) pen.moveTo(x, y); else pen.lineTo(x, y);
+  }
+  pen.stroke();
+}
+function stopTone() {
+  if (oscillator) { oscillator.stop(); oscillator.disconnect(); oscillator = null; }
+  listen.textContent = 'Play tone';
+}
+listen.addEventListener('click', async () => {
+  if (oscillator) return stopTone();
+  listen.disabled = true;
+  try {
+    audio ??= new AudioContext();
+    await audio.resume();
+    if (document.hidden || panels[0].hidden) return;
+    const gain = audio.createGain();
+    gain.gain.value = .045;
+    oscillator = audio.createOscillator();
+    oscillator.frequency.value = Number(pitch.value);
+    oscillator.connect(gain).connect(audio.destination);
+    oscillator.onended = () => gain.disconnect();
+    oscillator.start();
+    listen.textContent = 'Stop tone';
+  } catch { listen.textContent = 'Audio unavailable'; }
+  finally { listen.disabled = false; }
+});
+pitch.addEventListener('input', draw);
+document.addEventListener('visibilitychange', () => { if (document.hidden) stopTone(); });
+window.addEventListener('pagehide', stopTone);
+function selectProject() {
+  const current = panels.find(p => '#' + p.id === location.hash) || panels[0];
+  panels.forEach(p => p.hidden = p !== current);
+  links.forEach(link => {
+    if (link.hash === '#' + current.id) link.setAttribute('aria-current','true');
+    else link.removeAttribute('aria-current');
+  });
+  if (current.id !== 'voice') stopTone();
+}
+links.forEach(link => link.addEventListener('click', event => {
+  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+  selectProject();
+}));
+window.addEventListener('hashchange', selectProject);
+window.addEventListener('popstate', selectProject);
+document.querySelectorAll('[data-lang]').forEach(button => button.onclick = () => {
+  const prompt = document.querySelector('#prompt');
+  prompt.lang = button.dataset.lang;
+  prompt.dir = prompt.lang === 'ur' ? 'rtl' : 'ltr';
+  prompt.textContent = prompt.lang === 'ur' ? 'میں کن موضوعات کے بارے میں پوچھ سکتا ہوں؟' : 'What topics can I ask about?';
+  document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+});
+document.querySelector('#sum').onsubmit = event => {
+  event.preventDefault();
+  const fields = event.target.elements;
+  const a = fields.first.valueAsNumber, b = fields.second.valueAsNumber;
+  const result = { '+': a+b, '-': a-b, '*': a*b, '/': a/b }[fields.op.value];
+  document.querySelector('#answer').textContent = fields.op.value === '/' && b === 0 ? 'Cannot divide by zero' : Number.isFinite(result) ? Number(result.toPrecision(12)).toString() : 'Outside numeric range';
+};
+selectProject();
+draw();
+</script>
 </body>
 </html>
