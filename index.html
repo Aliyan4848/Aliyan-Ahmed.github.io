@@ -1,90 +1,71 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Aliyan Ahmed | Portfolio</title>
-  <link rel="stylesheet" href="style.css"/>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aliyan Ahmed’s software engineering and UI/UX portfolio, featuring conversational AI, web applications, and interface design.">
+  <title>Aliyan Ahmed — Software Engineer &amp; UI/UX Designer</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
-<body>
-
-  <header>
-    <div class="logo">Aliyan.dev</div>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="shell mast">
+    <a class="brand" href="#top" aria-label="Aliyan.dev home"><b aria-hidden="true">a.</b>Aliyan.dev</a>
+    <nav aria-label="Main navigation"><a href="#projects">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
   </header>
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-content">
-      <h1>Hi, I'm <span>Aliyan Ahmed</span></h1>
-      <h3>Software Engineer | UI/UX Designer | Developer</h3>
-      <p>Building futuristic digital experiences with modern technologies.</p>
-      <div class="buttons">
-        <a href="#projects" class="btn">View Projects</a>
-        <a href="#contact" class="btn outline">Hire Me</a>
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="name">
+      <div><p class="eyebrow">Software engineer &amp; UI/UX designer</p>
+        <h1 id="name">Aliyan<br><em>Ahmed.</em></h1>
+        <p class="intro">I design interfaces and build tools that turn everyday questions into conversations.</p>
+        <a class="button" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
       </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about" class="section">
-    <h2>About Me</h2>
-    <p>
-      I am a passionate software engineer specializing in web development,
-      mobile apps, UI/UX design, and branding. I love creating futuristic,
-      clean, and user-focused digital experiences.
-    </p>
-  </section>
-
-  <!-- SKILLS -->
-  <section id="skills" class="section">
-    <h2>Skills</h2>
-    <div class="grid">
-      <div class="card">Web Development</div>
-      <div class="card">App Development</div>
-      <div class="card">UI/UX Design</div>
-      <div class="card">Branding Design</div>
-      <div class="card">AI Integration</div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects" class="section">
-    <h2>Projects</h2>
-    <div class="grid">
-      <div class="card">
-        Calculator App
-        <p>HTML/CSS/JS calculator with clean UI</p>
-      </div>
-      <div class="card">
-        AI Chatbot
-        <p>Smart chatbot using APIs</p>
-      </div>
-      <div class="card">
-        Portfolio Website
-        <p>Futuristic UI design system</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="section">
-    <h2>Contact Me</h2>
-    <p>Email: ali@example.com</p>
-    <p>GitHub: github.com/aliyan</p>
-    <p>LinkedIn: linkedin.com/in/aliyan</p>
-  </section>
-
-  <footer>
-    <p>© 2026 Aliyan Ahmed | Built with passion 🚀</p>
-  </footer>
-
+      <a class="feature" href="https://github.com/Aliyan4848/voice-ai-app">
+        <span class="eyebrow">Featured project</span>
+        <span class="wave" aria-hidden="true">
+          <i style="--height:12%"></i>
+          <i style="--height:18%"></i>
+          <i style="--height:13%"></i>
+          <i style="--height:31%"></i>
+          <i style="--height:22%"></i>
+          <i style="--height:48%"></i>
+          <i style="--height:67%"></i>
+          <i style="--height:40%"></i>
+          <i style="--height:27%"></i>
+          <i style="--height:53%"></i>
+          <i style="--height:76%"></i>
+          <i style="--height:99%"></i>
+          <i style="--height:86%"></i>
+          <i style="--height:63%"></i>
+          <i style="--height:39%"></i>
+          <i style="--height:59%"></i>
+          <i style="--height:81%"></i>
+          <i style="--height:69%"></i>
+          <i style="--height:46%"></i>
+          <i style="--height:26%"></i>
+          <i style="--height:41%"></i>
+          <i style="--height:54%"></i>
+          <i style="--height:33%"></i>
+          <i style="--height:18%"></i>
+          <i style="--height:25%"></i>
+          <i style="--height:12%"></i>
+          <i style="--height:8%"></i>
+        </span>
+        <span class="feature-title">Voice AI Assistant <span aria-hidden="true">↗</span></span>
+        <span class="caption">Voice-to-voice AI · Gradio</span>
+      </a>
+    </section>
+    <section id="projects" aria-labelledby="work-title">
+      <h2 id="work-title">Selected work</h2>
+      <a class="project" href="https://github.com/Aliyan4848/voice-ai-app"><span class="category">Conversational AI</span><div><h3>Voice AI Assistant</h3><p>A voice interface that listens with Whisper, remembers the conversation, and speaks its reply aloud.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="project" href="https://github.com/Aliyan4848/Legal-Aid-Chatbot"><span class="category">Web application</span><div><h3>Pakistani Legal Aid Chatbot</h3><p>An Urdu and English interface for exploring questions about Pakistani law, built with Next.js and Flask.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="project" href="https://github.com/Aliyan4848/Calculator"><span class="category">Everyday tools</span><div><h3>Calculator</h3><p>A compact Streamlit app for everyday calculations.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+    </section>
+    <section id="about" class="about"><div><h2>About me</h2><p>I’m a software engineer with a designer’s interest in how people use what I build. My work spans web and mobile apps, interface design, and branding.</p></div>
+      <div id="skills"><h3>Skills</h3><ul><li>Web development</li><li>App development</li><li>UI/UX design</li><li>Brand design</li><li>AI integration</li></ul></div>
+    </section>
+    <section id="contact" class="contact"><div><p class="eyebrow">Contact</p><h2>Find me on GitHub.</h2></div><a class="button" href="https://github.com/Aliyan4848">@Aliyan4848 <span aria-hidden="true">↗</span></a></section>
+  </main>
+  <footer class="shell"><span>© 2026 Aliyan Ahmed</span><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
